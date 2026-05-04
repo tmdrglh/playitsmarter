@@ -1,0 +1,26 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# nflreadpy data cache
+.nflreadpy_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Daten (lokale Caches, große Dateien)
+data/raw/
+*.parquet
+*.csv
+
+# Secrets
+.env
